@@ -1,19 +1,25 @@
 # Bertini package wiki
 ### How to git? (simplified manual)
-* Clone a repo: _git clone git@github.com:antonleykin/M2.git_
-* Switch to our branch: _git checkout Bertini_
-* Pull in the changes from repo: _git pull_
-* Commit (after making changes locally): _git commit -a -m "message for the log"_  
-* Push the local commits: _git push_
-
+* Clone a repo: 
+`git clone git@github.com:antonleykin/M2.git`
+* Switch to our branch: 
+`git checkout Bertini`
+* Pull in the changes from repo: 
+`git pull`
+* Commit (after making changes locally): 
+`git commit -a -m "message for the log"`  
+* Push the local commits: 
+`git push`
+* At any time see the status (in particular, it tells you which branch you are on): 
+`git status`
+ 
 ### The "minutes" of May 23
 (approved by Maya)
 
 M2 v 1.6 released.  Our code should work with 1.5 or 1.6.
-M2 switching to GitHub (sp?), from svn.
-  https://github.com/Macaulay2/M2/tree/master/M2/Macaulay2/packages
-For now, we continue with svn. 
-GitHub syncs up with svn regularly -- shouldn't be a problem if we use both.
+M2 switching to GitHub from svn soon.
+
+To see code on our branch on the web follow [https://github.com/antonleykin/M2/tree/Bertini/M2/Macaulay2/packages](https://github.com/antonleykin/M2/tree/Bertini/M2/Macaulay2/packages)
 
 To finish:  Code + paper
 
