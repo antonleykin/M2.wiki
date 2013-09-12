@@ -16,6 +16,7 @@
 `git status`
 * Graphical tool: 
 `gitk` (for Linux)
+
 ### The "minutes" of May 23
 (approved by Maya)
 
