@@ -17,6 +17,20 @@
 * Graphical tool: 
 `gitk` (for Linux)
 
+### Todo list for revision
+
+Software:
+* Resolve the error that occurs with bertiniRefineSols (see review).
+* Update bertiniZeroDimSolve so that the function outputs information about singular points, in particular, let's add an "isSingularSolution" flag and any other's that Dan suggests.
+
+Documentation:
+* On the main page, add a blurb telling users that they can change the executable path for Bertini by updating the init-Bertini.m2 file.  (Or maybe Anton has a better suggestion to handle this issue that was brought up in the review?)
+* Say that bertiniRefineSols only refines non-singular points
+* Add examples showing how to deal with homogeneous systems in bertiniTrackHomotopy, bertiniParameterHomotopy, and bertiniRefineSols.
+
+Paper:
+* Add an example for bertiniTrackHomotopy
+* Fix typos
 
 ### The "minutes" of October 1
 
