@@ -29,8 +29,8 @@ Additional Comments 2/15:
  NV#2_0#Points
 
  NV#2_0#Equations
-* How do I print the coordinates of a point so that I see all computed digits? 
-* Is there something in NAGTYPES that we can use to determine the real solutions of a set of points? 
+* How do we print the coordinates of a point so that we can see all computed digits? 
+* Is NAGTYPES able to determine the real solutions of a set of points? 
 Just checking if the coordinates are real isn't enough if we have projective points because the real point could be scaled by a complex number. 
 
 
