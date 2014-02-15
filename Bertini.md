@@ -19,6 +19,18 @@
 
 ### Todo list for revision
 
+Additional Comments 2/15:
+*Do we want to put something in the positive dimensional section about how we can pull information form the numerical variety NV, for example by entering
+ peek NV#2
+ NV#2_0#Slice
+ NV#2_0#Points
+ NV#2_0#Equations
+*How do I print the coordinates of a point so that I see all computed digits? 
+*Is there something in NAGTYPES that we can use to determine the real solutions of a set of points? 
+Just checking if the coordinates are real isn't enough if we have projective points because the real point could be scaled by a complex number. 
+
+
+
 Software:
 * Resolve the error that occurs with bertiniRefineSols (see review).
 * Update bertiniZeroDimSolve so that the function outputs information about singular points, in particular, let's add an "isSingularSolution" flag and any other's that Dan suggests.
