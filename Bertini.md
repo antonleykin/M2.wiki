@@ -29,7 +29,7 @@ Documentation:
 * Add examples showing how to deal with homogeneous systems in ~~bertiniTrackHomotopy~~, ~~bertiniParameterHomotopy~~, and bertiniRefineSols. Jose added a bertiniParameterHomotopy and bertiniTrackHomotopy ISPROJECTIVE example to the documentation. bertiniRefine still has problems when you have homogeneous coordinates :( Jose will discuss this with Dan.
 
 Paper:
-* Add an example for bertiniTrackHomotopy
+* ~~Add an example for bertiniTrackHomotopy~~
 * Fix typos
 
 ### The "minutes" of October 1
