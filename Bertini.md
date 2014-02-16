@@ -28,6 +28,7 @@ Additional Comments 2/15:
 * How do we print the coordinates of a point so that we can see all computed digits? 
 * Side comment: Is NAGTYPES able to determine the real solutions of a set of points? 
 Just checking if the coordinates are real isn't enough if we have projective points because the real point could be scaled by a complex number. 
+* Another Side comment: On Friday, March 14 I will be giving a splitting time with Jon at the algebraic statistics seminar here at Berkeley.  My half of the talk will include a demonstration of our package.  
 
 
 
