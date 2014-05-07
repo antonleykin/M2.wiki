@@ -17,6 +17,13 @@
 * Graphical tool: 
 `gitk` (for Linux)
 
+### Current bugs 
+
+* General note: (1) `check "Bertini"` and (2) `installPackage "Bertini"` has to pass without errors!
+* Run (2) to see that two examples in the docs fail (Jose?)
+* `bertiniRefineSols` should detect "sharpening failures" and mark points `SolutionStatus=>RefinementFailure`
+
+
 ### Todo list for revision
 
 
