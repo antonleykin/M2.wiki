@@ -34,8 +34,11 @@ Software:
 
 Documentation:
 * ~~On the main page, add a blurb telling users that they can change the executable path for Bertini by updating the init-Bertini.m2 file.  (Or maybe Anton has a better suggestion to handle this issue that was brought up in the review?)~~
-* Say that bertiniRefineSols only refines non-singular points
-* Add examples showing how to deal with homogeneous systems in ~~bertiniTrackHomotopy~~, ~~bertiniParameterHomotopy~~, and bertiniRefineSols. Jose added a bertiniParameterHomotopy and bertiniTrackHomotopy ISPROJECTIVE example to the documentation. bertiniRefine still has problems when you have homogeneous coordinates :( Jose will discuss this with Dan.
+* Say that bertiniRefineSols only refines non-singular points.
+* Say that bertiniRefineSols does not refine non homogenous coordinates.---To get this to work we would have to do a linear algebra solve. Jose thinks we should do this in the next version. 
+* Add examples showing how to deal with homogeneous systems in ~~bertiniTrackHomotopy~~, ~~bertiniParameterHomotopy~~, and bertiniRefineSols. 
+* ~~Add a bertiniParameterHomotopy and bertiniTrackHomotopy with ISPROJECTIVE example to the documentation.~~
+
 
 Paper:
 * ~~Add an example for bertiniTrackHomotopy~~
