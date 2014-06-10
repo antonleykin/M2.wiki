@@ -19,10 +19,10 @@
 
 ### Current bugs 
 
-* General note: (1) `check "Bertini"` and (2) `installPackage "Bertini"` have to pass without errors!
-* Run (2) to see that two examples in the docs fail (Jose?)
+* **General note: (1) `check "Bertini"` and (2) `installPackage "Bertini"` have to pass without errors!**
+* ~~Run (2) to see that two examples in the docs fail~~ Anton: Jose, I've commented out failing examples... you should fix these.
 * `bertiniRefineSols` should detect "sharpening failures" and mark points with `SolutionStatus=>RefinementFailure`
-
+* There is a lot of keys with no documentation: run `installPackage "Bertini"` to see.
 
 ### Todo list for revision
 
