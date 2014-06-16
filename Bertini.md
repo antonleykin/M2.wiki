@@ -31,7 +31,7 @@
 Software:
 * Resolve the error that occurs with bertiniRefineSols (see review).
 * ~~Update bertiniZeroDimSolve so that the function outputs information about singular points, in particular, let's add an "isSingularSolution" flag and any other's that Dan suggests.~~
-*~~Add Multiplicity flag. ~~
+* ~~Add Multiplicity flag.~~
 * Add message to alert user of path failures.
 * Add a way to control how verbose the package is.
 
