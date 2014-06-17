@@ -23,6 +23,10 @@
 * ~~Run (2) to see that two examples in the docs fail~~ Anton: Jose, I've commented out failing examples... you should fix these.
 * ~~`bertiniRefineSols` should detect "sharpening failures" and mark points with `SolutionStatus=>RefinementFailure`~~
 * There is a lot of keys with no documentation: run `installPackage "Bertini"` to see.
+* Have to find a way to handle variables like `x_(1,2,3)` frequently used by M2 users. Perhaps, change to `x_1_2_3`? In general, 
+  * transform **all** unallowed symbols in variables names to `_`
+  * check that all variables have distinct names
+  * if not, introduce a new polynomial ring in the same number of dummy variables, run Bertini, map the polynomial output (if any) to the original ring.
 
 ### Todo list for revision
 
