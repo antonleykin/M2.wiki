@@ -27,6 +27,7 @@
   * transform **all** unallowed symbols in variables names to `_`
   * check that all variables have distinct names
   * if not, introduce a new polynomial ring in the same number of dummy variables, run Bertini, map the polynomial output (if any) to the original ring.
+* See directory `bugs/anton/Bertini/` for more known bugs.
 
 ### Todo list for revision
 
