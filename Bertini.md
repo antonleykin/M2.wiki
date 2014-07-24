@@ -22,12 +22,15 @@
 * **General note: (1) `check "Bertini"` and (2) `installPackage "Bertini"` have to pass without errors!**
 * ~~Run (2) to see that two examples in the docs fail~~ Anton: Jose, I've commented out failing examples... you should fix these.
 * ~~`bertiniRefineSols` should detect "sharpening failures" and mark points with `SolutionStatus=>RefinementFailure`~~
-* Some functions don't set `SolutionStatus=>...` in the output points. E.g., `bertiniTrackHomotopy`.
+* ~~Some functions don't set `SolutionStatus=>...` in the output points. E.g., `bertiniTrackHomotopy`.~~
 * There is a lot of keys with no documentation: run `installPackage "Bertini"` to see.
 * Have to find a way to handle variables like `x_(1,2,3)` frequently used by M2 users. Perhaps, change to `x_1_2_3`? In general, 
   * transform **all** unallowed symbols in variables names to `_`
   * check that all variables have distinct names
-  * if not, introduce a new polynomial ring in the same number of dummy variables, run Bertini, map the polynomial output (if any) to the original ring.
+  * if not, introduce a new polynomial ring in the same number of dummy variables, run Bertini, map the polynomial output (if any) to the original ring. 
+
+For the time-being, I added a note in the documentation about acceptable variable names  -Liz.
+
 * See directory `bugs/anton/Bertini/` for more known bugs.
 
 ### Todo list for revision
@@ -39,19 +42,19 @@ Software:
 * ~~Update bertiniZeroDimSolve so that the function outputs information about singular points, in particular, let's add an "isSingularSolution" flag and any other's that Dan suggests.~~
 * ~~Add Multiplicity flag.~~
 * ~~Add message to alert user of path failures.~~
-* Add a way to control how verbose the package is.
+* ~~Add a way to control how verbose the package is.~~
 
 Documentation:
 * ~~On the main page, add a blurb telling users that they can change the executable path for Bertini by updating the init-Bertini.m2 file.  (Or maybe Anton has a better suggestion to handle this issue that was brought up in the review?)~~
-* Say that bertiniRefineSols only refines non-singular points.
-* Say that bertiniRefineSols does not refine non homogenous coordinates.---To get this to work we would have to do a linear algebra solve. Jose thinks we should do this in the next version. 
+* ~~Say that bertiniRefineSols only refines non-singular points.~~
+* ~~Say that bertiniRefineSols does not refine non homogenous coordinates.~~---To get this to work we would have to do a linear algebra solve. Jose thinks we should do this in the next version. 
 * Add examples showing how to deal with homogeneous systems in ~~bertiniTrackHomotopy~~, ~~bertiniParameterHomotopy~~, and bertiniRefineSols. 
 * ~~Add a bertiniParameterHomotopy and bertiniTrackHomotopy with ISPROJECTIVE example to the documentation.~~
 
 
 Paper:
 * ~~Add an example for bertiniTrackHomotopy~~
-* Fix typos
+* ~~Fix typos~~
 
 ### The "minutes" of October 1
 
