@@ -26,8 +26,8 @@
   * if not, introduce a new polynomial ring in the same number of dummy variables, run Bertini, map the polynomial output (if any) to the original ring. 
 For the time-being, I added a note in the documentation about acceptable variable names  -Liz.
 * The "banner" should be displayed at most once per session. 
-* There should be a way to suppress all output to stdout.
 * How to delete /tmp files at the end of the run? Should we do that by default.
+* Revisit witness file parsing function: make sure correct number of hyperplane equations are grabbed.
 * Error handling:
   * bertini not installed scenario
   * bertiniSample can't find a Bertini file describing a witness set   
