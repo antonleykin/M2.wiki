@@ -30,7 +30,9 @@ For the time-being, I added a note in the documentation about acceptable variabl
 * Revisit witness file parsing function: make sure correct number of hyperplane equations are grabbed.
 * Error handling:
   * bertini not installed scenario
-  * bertiniSample can't find a Bertini file describing a witness set   
+  * bertiniSample can't find a Bertini file describing a witness set
+* Capture more output from bertini:
+  * failure info: e.g., paths that diverged.   
 * ~~Run (2) to see that two examples in the docs fail~~ Anton: Jose, I've commented out failing examples... you should fix these.
 * ~~`bertiniRefineSols` should detect "sharpening failures" and mark points with `SolutionStatus=>RefinementFailure`~~
 * ~~Some functions don't set `SolutionStatus=>...` in the output points. E.g., `bertiniTrackHomotopy`.~~
