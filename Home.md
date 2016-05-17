@@ -29,3 +29,7 @@ in the packages directory
 ### Branches:
 * [Bertini](https://github.com/antonleykin/M2/wiki/Bertini)
 * [SLPexpressions](https://github.com/antonleykin/M2/wiki/SLPexpressions)
+* [egb](https://github.com/antonleykin/M2/wiki/egb): Equivariant Groebner bases
+* [NAG](https://github.com/antonleykin/M2/wiki/NAG): stable version of NumericalAlgebraicGeometry
+
+
