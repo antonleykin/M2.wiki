@@ -1,6 +1,8 @@
 ## Anton's fork of M2
 
 ### How to git? (simplified manual)
+* The best practice (for github) is to set up an SSH-key: https://github.com/settings/keys
+  (read https://help.github.com/articles/generating-an-ssh-key/ for instructions)
 * Clone a repo: 
 `git clone git@github.com:antonleykin/M2.git`
 * The directory of interest:
@@ -25,3 +27,4 @@ in the packages directory
 
 ### Branches:
 * [Bertini](https://github.com/antonleykin/M2/wiki/Bertini)
+* [SLPexpressions](https://github.com/antonleykin/M2/wiki/SLPexpressions)
