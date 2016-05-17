@@ -5,12 +5,12 @@
 `git clone git@github.com:antonleykin/M2.git`
 * The directory of interest:
 `cd M2/M2/Macaulay2/packages`
-* Switch to our branch (by default the branch is `master`): 
+* Switch to our branch (by default the branch is _master_): 
 `git checkout MYBRANCH`
 * Pull in the changes from repo: 
 `git pull`
 * Commit (after making changes locally): 
-`git commit -a -m "message for the log"`  
+`git commit -am "message for the log"`  
 * Push the local commits: 
 `git push`
 * At any time see the status (in particular, it tells you which branch you are on): 
