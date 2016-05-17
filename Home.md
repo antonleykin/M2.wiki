@@ -1,6 +1,7 @@
 ## Anton's fork of M2
 
 ### How to git? (simplified manual)
+* Get a github account.
 * The best practice (for github) is to set up an SSH-key: https://github.com/settings/keys
   (read https://help.github.com/articles/generating-an-ssh-key/ for instructions)
 * Clone a repo: 
