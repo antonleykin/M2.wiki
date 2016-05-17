@@ -8,8 +8,8 @@
 `git clone git@github.com:antonleykin/M2.git`
 * The directory of interest:
 `cd M2/M2/Macaulay2/packages`
-* Switch to our branch (by default the branch is _master_): 
-`git checkout MYBRANCH`
+* Switch to your branch (if necessary; by default YOURBRANCH=_master_): 
+`git checkout YOURBRANCH`
 * Pull in the changes from repo: 
 `git pull`
 * Commit (after making changes locally): 
