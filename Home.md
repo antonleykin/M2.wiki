@@ -22,6 +22,12 @@
 `gitk` (for Linux)
 
 ### Notes to self
+* Add the line 
+
+`path = {"<directory where M2 repo is>/M2/M2/Macaulay2/packages"} | path`
+
+to [init.m2]http://www.math.uiuc.edu/Macaulay2/doc/Macaulay2-1.7/share/doc/Macaulay2/Macaulay2Doc/html/_initialization_spfile.html
+
 * Do not forget 
 `make -k install check`
 in the packages directory
