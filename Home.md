@@ -10,10 +10,12 @@
 `cd M2/M2/Macaulay2/packages`
 * Switch to your branch (if necessary; by default YOURBRANCH=_master_): 
 `git checkout YOURBRANCH`
-* Pull in the changes from repo: 
+* Pull in the updates from repo: 
 `git pull`
+(do this often; pull right before a commit -- that will save you a lot of trouble) 
 * Commit (after making changes locally): 
-`git commit -am "message for the log"`  
+`git commit -am "message for the log"` 
+(this submits your updates to all files that are tracked by the repo)
 * Push the local commits: 
 `git push`
 * At any time see the status (in particular, it tells you which branch you are on): 
