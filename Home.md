@@ -6,7 +6,7 @@
   (read https://help.github.com/articles/generating-an-ssh-key/ for instructions)
 * Clone a repo: 
 **`git clone git@github.com:antonleykin/M2.git`**
-* The directory of interest:
+* One directory of interest:
 `cd M2/M2/Macaulay2/packages`
 * Switch to your branch (if necessary; by default YOURBRANCH=_master_): 
 `git checkout YOURBRANCH`
@@ -14,7 +14,7 @@
 **`git pull`**
 (do this often; pull right before a commit -- that will save you a lot of trouble) 
 * Commit your local edits: 
-**`git commit -am "message for the log"` **
+**`git commit -am "message for the log"`**
 (this submits your updates to all files that are tracked by the repo; if you need the repo to track an additional file use `git add FILENAME` before committing)
 * Push the local commits: 
 **`git push`**
