@@ -24,7 +24,7 @@
 `gitk` (for Linux)
 * Conflict resolution: try to avoid, but...
  * the most typical conflict occurs when two people commit changes to the same part of a file: see (merge)[https://help.github.com/articles/resolving-a-merge-conflict-from-the-command-line/] conflicts resolution.
- * **git stash** and **git stash apply* could be used to "hide" and then reapply your _uncommitted_ changes: that helps in a scenario when **git pull** complains that you made changes (most likely to a different part) of the file that somebody else changed.
+ * **git stash** and **git stash apply** could be used to "hide" and then reapply your _uncommitted_ changes: that helps in a scenario when **git pull** complains that you made changes (most likely to a different part) of the file that somebody else changed.
          
 ### Other notes:
 * Add the line 
