@@ -22,7 +22,10 @@
 **`git status`**
 * Graphical tool: 
 `gitk` (for Linux)
-
+* Conflict resolution: try to avoid, but...
+ * the most typical conflict occurs when two people commit changes to the same part of a file: see (merge)[https://help.github.com/articles/resolving-a-merge-conflict-from-the-command-line/] conflicts resolution.
+ * **git stash** and **git stash apply* could be used to "hide" and then reapply your _uncommitted_ changes: that helps in a scenario when **git pull** complains that you made changes (most likely to a different part) of the file that somebody else changed.
+         
 ### Other notes:
 * Add the line 
 
@@ -30,9 +33,9 @@
 
 to [init.m2](http://www.math.uiuc.edu/Macaulay2/doc/Macaulay2-1.7/share/doc/Macaulay2/Macaulay2Doc/html/_initialization_spfile.html)
 
-* Do not forget 
+* To check integrity of all packages  
 `make -k install check`
-in the packages directory
+in the packages directory.
 
 ### Branches:
 * [SLPexpressions](https://github.com/antonleykin/M2/wiki/SLPexpressions)
