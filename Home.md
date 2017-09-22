@@ -1,6 +1,6 @@
-## Anton's fork of M2
+# Anton's fork of M2
 
-### How to git? (simplified manual)
+## How to git? (simplified manual)
 * Get a github account.
 * The best practice (for github) is to set up an SSH-key: https://github.com/settings/keys
   (read https://help.github.com/articles/generating-an-ssh-key/ for instructions)
@@ -26,7 +26,7 @@
  * the most typical conflict occurs when two people commit changes to the same part of a file: see (merge)[https://help.github.com/articles/resolving-a-merge-conflict-from-the-command-line/] conflicts resolution.
  * **`git stash`** and **`git stash apply`** could be used to "hide" and then reapply your _uncommitted_ changes: that helps in a scenario when `git pull` complains that you made changes (most likely to a different part) of the file that somebody else changed.
          
-### Other notes:
+## Other notes:
 * Add the line 
 
 `path = {"<directory where M2 repo is>/M2/M2/Macaulay2/packages/"} | path`
@@ -37,10 +37,12 @@ to [init.m2](http://www.math.uiuc.edu/Macaulay2/doc/Macaulay2-1.7/share/doc/Maca
 `make -k install check`
 in the packages directory.
 
-### Branches:
-* [SLPexpressions](https://github.com/antonleykin/M2/wiki/SLPexpressions)
-* [egb](https://github.com/antonleykin/M2/wiki/egb): Equivariant Groebner bases
-* [NAG](https://github.com/antonleykin/M2/wiki/NAG): stable version of NumericalAlgebraicGeometry
-* [Bertini](https://github.com/antonleykin/M2/wiki/Bertini): Bertini interface project (migrated to https://github.com/BertiniM2/M2) 
+## Branches:
+* [WSet](https://github.com/antonleykin/M2/wiki/WSet): witness sets in NumericalAG
+* [SLPexpressions](https://github.com/antonleykin/M2/wiki/SLPexpressions): straight line programs
+* [NAG](https://github.com/antonleykin/M2/wiki/NAG): a stable version of `NumericalAlgebraicGeometry`
+### Deprecated
+* [egb](https://github.com/antonleykin/M2/wiki/egb): Equivariant Groebner bases, migrated to (https://github.com/kroner/M2/tree/egb)
+* [Bertini](https://github.com/antonleykin/M2/wiki/Bertini): `Bertini` interface project, migrated to (https://github.com/BertiniM2/M2)
 
 
