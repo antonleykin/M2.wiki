@@ -37,12 +37,4 @@ to [init.m2](http://www.math.uiuc.edu/Macaulay2/doc/Macaulay2-1.7/share/doc/Maca
 `make -k install check`
 in the packages directory.
 
-## Branches:
-* [WSet](https://github.com/antonleykin/M2/wiki/WSet): witness sets in NumericalAG
-* [SLPexpressions](https://github.com/antonleykin/M2/wiki/SLPexpressions): straight line programs
-* [NAG](https://github.com/antonleykin/M2/wiki/NAG): a stable version of `NumericalAlgebraicGeometry`
-### Deprecated
-* [egb](https://github.com/antonleykin/M2/wiki/egb): Equivariant Groebner bases, migrated to (https://github.com/kroner/M2/tree/egb)
-* [Bertini](https://github.com/antonleykin/M2/wiki/Bertini): `Bertini` interface project, migrated to (https://github.com/BertiniM2/M2)
-
-
+* [Keyboard shortcuts](https://antonleykin.math.gatech.edu/M2/emacs4dummies.html) for `emacs` 
