@@ -6,20 +6,17 @@
   (read https://help.github.com/articles/generating-an-ssh-key/ for instructions)
 * Clone a repo: 
 **`git clone git@github.com:antonleykin/M2.git`**
-* One directory of interest:
-`cd M2/M2/Macaulay2/packages`
 * Switch to your branch (if necessary; by default YOURBRANCH=_master_): 
 `git checkout YOURBRANCH`
-* Pull in the updates from repo: 
-**`git pull`**
-(do this often; pull right before a commit -- that will save you a lot of trouble) 
-* Commit your local edits: 
-**`git commit -am "message for the log"`**
-(this submits your updates to all files that are tracked by the repo; if you need the repo to track an additional file use `git add FILENAME` before committing)
-* Push the local commits: 
-**`git push`**
-* At any time see the status (in particular, it tells you which branch you are on): 
-**`git status`**
+* Change directory to the directory of interest (inside the cloned repo):
+`cd M2/M2/Macaulay2/packages`
+* Your "cycle" could be...
+  * Pull in the updates from repo: **`git pull`**
+  (do this often -- this updates your local repo with the changes others made; pull right before a commit -- that will save you a lot of trouble) 
+  * Commit your local edits: **`git commit -am "message for the log"`**
+  (this submits your updates to all files that are tracked by the repo; if you need the repo to track an additional file use `git add FILENAME` before committing)
+  * Push the local commits: **`git push`** (this "sends" your changes to the remote repo)
+  * At any time see the status (in particular, it tells you which branch you are on): **`git status`**
 * Interactive tools: 
 [magit](https://magit.vc/) (for emacs), 
 `gitk` (graphical tool for Linux),
