@@ -28,7 +28,7 @@ VSCode, ..., even Matlab.
 
 `path = {"<directory where M2 repo is>/M2/M2/Macaulay2/packages/"} | path`
 
-to [init.m2](https://macaulay2.com/Macaulay2/doc/Macaulay2-1.7/share/doc/Macaulay2/Macaulay2Doc/html/_initialization_spfile.html)
+to [init.m2](https://macaulay2.com/doc/Macaulay2-1.24.05/share/doc/Macaulay2/Macaulay2Doc/html/_initialization_spfile.html)
 
 * To check integrity of all packages  
 `make -k install check`
